@@ -1,0 +1,5 @@
+data/raw/
+data/processed/
+desktop.ini
+.ipynb_checkpoints/
+__pycache__/
